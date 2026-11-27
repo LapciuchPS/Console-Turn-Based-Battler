@@ -1,0 +1,26 @@
+
+# Visual Studio
+.vs/
+**/.vs/
+*.user
+*.suo
+*.vsidx
+
+# Build output
+x64/
+x86/
+Debug/
+Release/
+[Bb]in/
+[Oo]bj/
+
+# Compiled files
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.pch
+
+# Windows
+Thumbs.db
+Desktop.ini
