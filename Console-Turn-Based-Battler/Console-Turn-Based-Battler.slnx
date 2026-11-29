@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Console-Turn-Based-Battler.vcxproj" />
+  <Project Path="Console-Turn-Based-Battler.vcxproj" Id="fb5a7423-adc5-4022-b480-3d211e00bb36" />
 </Solution>
