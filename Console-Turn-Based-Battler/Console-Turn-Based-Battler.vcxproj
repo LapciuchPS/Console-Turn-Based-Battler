@@ -141,6 +141,7 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Arena.ixx" />
     <ClCompile Include="Enemy.ixx" />
     <ClCompile Include="UnitFactory.ixx" />
     <ClCompile Include="main.cpp" />

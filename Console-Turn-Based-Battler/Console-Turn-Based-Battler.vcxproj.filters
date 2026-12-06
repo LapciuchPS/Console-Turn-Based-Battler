@@ -19,6 +19,9 @@
     <Filter Include="Header Files\UnitFactory">
       <UniqueIdentifier>{b5d22e31-2418-4143-bfa1-df2cfbd59afe}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Header Files\Arena">
+      <UniqueIdentifier>{42f220d6-e1d5-4592-81c6-01923d8416f2}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
@@ -35,6 +38,9 @@
     </ClCompile>
     <ClCompile Include="UnitFactory.ixx">
       <Filter>Header Files\UnitFactory</Filter>
+    </ClCompile>
+    <ClCompile Include="Arena.ixx">
+      <Filter>Header Files\Arena</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>

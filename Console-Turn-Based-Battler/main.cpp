@@ -1,15 +1,16 @@
 import std;
 
-import UnitFactory;
+import Arena;
 
 int main()
 {
-	std::print("Hello Console-Turn-Based-Battler!");
+	std::println("Hello Console-Turn-Based-Battler!");
 
-	GoblinFactory gf{};
+	Arena arena{};
 
-	std::unique_ptr<Unit> goblin = gf.getEnemy();
-	std::cout<<goblin->attack();
+	arena.greet();
+	arena.makeRandomRivals(5);
+	arena.greet();
 
 	return 0;
 }

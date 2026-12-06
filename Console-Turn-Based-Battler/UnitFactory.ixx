@@ -12,30 +12,56 @@ public:
 	virtual std::unique_ptr<Unit> getEnemy() = 0;
 };
 
-export class GoblinFactory : public UnitFactory
+export enum class Factories
 {
-public:
-
-	std::unique_ptr<Unit> getEnemy() override
-	{
-		return std::make_unique<Enemy::Goblin>();
-	}
+	GoblinFactory,
+	BerserkerFactory,
+	DragonFactory,
+	Size //has to be always at the end of the enum scope
 };
 
-export class BerserkerFactory : public UnitFactory
+export namespace Factory
 {
-public:
-	std::unique_ptr<Unit> getEnemy() override
+	//factory classes
+	class GoblinFactory : public UnitFactory
 	{
-		return std::make_unique<Enemy::Berserker>();
-	}
-};
+	public:
 
-export class DragonFactory : public UnitFactory
-{
-public:
-	std::unique_ptr<Unit> getEnemy() override
+		std::unique_ptr<Unit> getEnemy() override
+		{
+			return std::make_unique<Enemy::Goblin>();
+		}
+	};
+
+	class BerserkerFactory : public UnitFactory
 	{
-		return std::make_unique<Enemy::Dragon>();
+	public:
+		std::unique_ptr<Unit> getEnemy() override
+		{
+			return std::make_unique<Enemy::Berserker>();
+		}
+	};
+
+	class DragonFactory : public UnitFactory
+	{
+	public:
+		std::unique_ptr<Unit> getEnemy() override
+		{
+			return std::make_unique<Enemy::Dragon>();
+		}
+	};
+
+
+	//useful functions
+	std::unique_ptr<Unit> getUnit(Factories factory_name)
+	{
+		switch (factory_name)
+		{
+		case Factories::GoblinFactory: return GoblinFactory{}.getEnemy();
+		case Factories::BerserkerFactory: return BerserkerFactory{}.getEnemy();
+		case Factories::DragonFactory: return DragonFactory{}.getEnemy();
+
+		default: return nullptr;
+		}
 	}
-};
+}
