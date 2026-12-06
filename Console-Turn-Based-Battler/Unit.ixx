@@ -6,7 +6,7 @@ protected:
 	int max_health{}, curr_health{}, attack_damage{}, armour{};
 
 public:
-	Unit(int max_health, int attack_damage, int armour) :
+	Unit(int max_health = 1, int attack_damage = 1, int armour = 1) :
 		max_health(max_health), attack_damage(attack_damage), armour(armour)
 	{
 		this->curr_health = this->max_health;

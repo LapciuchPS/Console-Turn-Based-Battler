@@ -13,19 +13,28 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="Header Files\Units">
+      <UniqueIdentifier>{0ecf78a8-91bf-44ee-b496-a514d84e7ab2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\UnitFactory">
+      <UniqueIdentifier>{b5d22e31-2418-4143-bfa1-df2cfbd59afe}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="Units.ixx">
-      <Filter>Header Files</Filter>
+      <Filter>Header Files\Units</Filter>
     </ClCompile>
     <ClCompile Include="Unit.ixx">
-      <Filter>Header Files</Filter>
+      <Filter>Header Files\Units</Filter>
     </ClCompile>
     <ClCompile Include="Enemy.ixx">
-      <Filter>Header Files</Filter>
+      <Filter>Header Files\Units</Filter>
+    </ClCompile>
+    <ClCompile Include="UnitFactory.ixx">
+      <Filter>Header Files\UnitFactory</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>

@@ -11,7 +11,7 @@ export namespace Enemy
 		inline static short goblins_num = 0;
 
 	public:
-		Goblin(int health, int attack_damage, int armour) :
+		Goblin(int health = 1, int attack_damage = 1, int armour = 1) :
 			Unit(health, attack_damage, armour)
 		{
 			++this->goblins_num;

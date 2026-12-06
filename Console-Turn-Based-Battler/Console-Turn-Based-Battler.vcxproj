@@ -142,6 +142,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="Enemy.ixx" />
+    <ClCompile Include="UnitFactory.ixx" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="Unit.ixx" />
     <ClCompile Include="Units.ixx" />
